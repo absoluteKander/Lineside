@@ -1,5 +1,7 @@
 # Lineside
 
+![Lineside](art/lineside-feature-1024x500.png)
+
 Lineside keeps track of the calls you're waiting on: the clinic, the lab, the insurance claim, the
 contractor, anyone who might call back. Each one is a **loop**. A loop holds that matter's calls,
 voicemails, texts and your own notes on one timeline, and tells you whose move it is. When a loop's
@@ -9,6 +11,12 @@ the loop and everything in it is removed, or archive it in case they come back.
 
 Lineside is not a contacts app and not a CRM. It is for the dozen numbers in your life that matter
 for a few weeks and then don't.
+
+<p align="center">
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/1-loops.png" width="30%" alt="The list of open loops, each with its own timeline and whose move it is">
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/2-loop.png" width="30%" alt="One loop: its timeline across the top, notes, texts and a voicemail below">
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/3-call.png" width="30%" alt="The phone's own call screen showing the loop's name and status, with the note pill">
+</p>
 
 This project was written entirely by Claude, an AI model made by Anthropic, at the direction of
 Absolute Candor, who specified the behavior, reviewed the result, and made every product and
